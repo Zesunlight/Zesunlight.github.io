@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 260" role="img" aria-label="自然数平方和的几何示意">
+  <rect width="680" height="260" rx="12" fill="#fafafa" stroke="#e5e7eb"/>
+  <text x="32" y="42" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', sans-serif" font-size="18" font-weight="600" fill="#111827">自然数平方和的几何示意</text>
+
+  <!-- 1 x 1 -->
+  <rect x="60" y="84" width="34" height="34" fill="#dbeafe" stroke="#3b82f6" stroke-width="1.5"/>
+  <text x="77" y="148" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="14" fill="#374151">1² = 1</text>
+
+  <!-- 2 x 2 -->
+  <g fill="#dbeafe" stroke="#3b82f6" stroke-width="1.5">
+    <rect x="170" y="84" width="34" height="34"/>
+    <rect x="204" y="84" width="34" height="34"/>
+    <rect x="170" y="118" width="34" height="34"/>
+    <rect x="204" y="118" width="34" height="34"/>
+  </g>
+  <text x="204" y="182" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="14" fill="#374151">2² = 4</text>
+
+  <!-- 3 x 3 -->
+  <g fill="#dbeafe" stroke="#3b82f6" stroke-width="1.5">
+    <rect x="310" y="84" width="34" height="34"/>
+    <rect x="344" y="84" width="34" height="34"/>
+    <rect x="378" y="84" width="34" height="34"/>
+    <rect x="310" y="118" width="34" height="34"/>
+    <rect x="344" y="118" width="34" height="34"/>
+    <rect x="378" y="118" width="34" height="34"/>
+    <rect x="310" y="152" width="34" height="34"/>
+    <rect x="344" y="152" width="34" height="34"/>
+    <rect x="378" y="152" width="34" height="34"/>
+  </g>
+  <text x="344" y="216" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="14" fill="#374151">3² = 9</text>
+
+  <!-- 合计 -->
+  <line x1="460" y1="78" x2="460" y2="196" stroke="#e5e7eb" stroke-width="1.5"/>
+  <text x="490" y="128" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', sans-serif" font-size="16" fill="#111827">1² + 2² + 3²</text>
+  <text x="490" y="162" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', sans-serif" font-size="20" font-weight="600" fill="#2563eb">= 14</text>
+</svg>

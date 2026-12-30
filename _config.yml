@@ -1,0 +1,13 @@
+title: 一朵深渊
+description: 文字、图片与公式的个人博客
+lang: zh-CN
+url: https://zesunlight.github.io
+
+remote_theme: jekyll/minima
+
+markdown: kramdown
+math_engine: mathjax
+
+plugins:
+  - jekyll-feed
+  - jekyll-sitemap
