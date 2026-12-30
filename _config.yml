@@ -4,6 +4,7 @@ lang: zh-CN
 url: https://zesunlight.github.io
 
 remote_theme: jekyll/minima
+permalink: /:year/:month/:day/:title/
 
 markdown: kramdown
 math_engine: mathjax
