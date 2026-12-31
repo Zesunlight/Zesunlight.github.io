@@ -18,11 +18,11 @@ tags: [Jekyll, KaTeX]
 
 > 先给答案，再给背景。
 
-| 内容 | 支持方式                                          |
-| ---- | ------------------------------------------------- |
-| 文字 | Markdown 原生                                     |
-| 图片 | 放到 `assets/images/`，用绝对路径引用             |
-| 公式 | MathJax 3，通过 `_includes/custom-head.html` 注入 |
+| 内容 | 支持方式 |
+| --- | --- |
+| 文字 | Markdown 原生 |
+| 图片 | 放到 `assets/images/`，用绝对路径引用 |
+| 公式 | KaTeX，自托管在 `assets/vendor/katex/`，自动渲染 |
 
 ```python
 def square_sum(n):
@@ -37,9 +37,11 @@ def square_sum(n):
 
 ## 3. 公式
 
+公式由自托管的 KaTeX 在浏览器端自动渲染，行内用 `$...$`，块级用 `$$...$$`；脚本与字体都在仓库内，不依赖外部 CDN。
+
 行内公式：$a^2 + b^2 = c^2$。
 
-含下标的行内公式需要包一层 `raw`，避免 kramdown 把 `_` 当作斜体语法：{% raw %}$x_1 + x_2 + \cdots + x_n${% endraw %}。
+含下标的行内公式需要包一层 `raw`，避免 kramdown 把 `_` 当作斜体语法（这是 Markdown 解析规则，与前端渲染引擎无关）：{% raw %}$x_1 + x_2 + \cdots + x_n${% endraw %}。
 
 块级公式（自然数平方和）：
 
