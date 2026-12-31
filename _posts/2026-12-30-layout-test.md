@@ -3,7 +3,7 @@ layout: post
 title: "排版测试：文字、图片与公式"
 date: 2026-12-30 12:00:00 +0800
 categories: [排版]
-tags: [Jekyll, MathJax]
+tags: [Jekyll, KaTeX]
 ---
 
 这是博客的第一篇文章，用来验证三类内容能否正常显示。
@@ -18,10 +18,10 @@ tags: [Jekyll, MathJax]
 
 > 先给答案，再给背景。
 
-| 内容 | 支持方式 |
-| --- | --- |
-| 文字 | Markdown 原生 |
-| 图片 | 放到 `assets/images/`，用绝对路径引用 |
+| 内容 | 支持方式                                          |
+| ---- | ------------------------------------------------- |
+| 文字 | Markdown 原生                                     |
+| 图片 | 放到 `assets/images/`，用绝对路径引用             |
 | 公式 | MathJax 3，通过 `_includes/custom-head.html` 注入 |
 
 ```python
